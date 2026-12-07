@@ -156,7 +156,6 @@ namespace CultistAccessibility.Core
         public static string CollectAll => T();
         public static string OutputHeading => T();
         public static string StoredHeading => T();
-        public static string Obstacle(string card) => F(nameof(Obstacle), card);
         public static string PageOf(int i, int n) => F(nameof(PageOf), i, n);
         public static string NoMorePages => T();
         public static string VerbStarted(string verb, string recipe, string time) => WithTime(F(nameof(VerbStarted), verb, recipe), time);

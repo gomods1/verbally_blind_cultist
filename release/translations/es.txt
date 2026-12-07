@@ -164,7 +164,6 @@ StartUnavailable = Iniciar, no disponible: estas cartas no forman una receta que
 CollectAll = Recoger todo
 OutputHeading = Resultados
 StoredHeading = Dentro
-Obstacle = Obstáculo: {0}
 PageOf = Página {0} de {1}
 NoMorePages = No hay más páginas.
 VerbStarted = {0} empieza: {1}

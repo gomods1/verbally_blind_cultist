@@ -157,7 +157,6 @@ StartUnavailable = 开始，不可用：这些卡牌无法组成可以开始的�
 CollectAll = 全部收下
 OutputHeading = 结果
 StoredHeading = 内部
-Obstacle = 障碍：{0}
 PageOf = 第 {0} 页，共 {1} 页
 NoMorePages = 没有其他页了。
 VerbStarted = {0}开始：{1}

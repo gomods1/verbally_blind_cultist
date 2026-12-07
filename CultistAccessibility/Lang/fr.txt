@@ -164,7 +164,6 @@ StartUnavailable = Commencer, indisponible : ces cartes ne forment pas une recet
 CollectAll = Tout récupérer
 OutputHeading = Résultats
 StoredHeading = À l'intérieur
-Obstacle = Obstacle : {0}
 PageOf = Page {0} sur {1}
 NoMorePages = Pas d'autre page.
 VerbStarted = {0} commence : {1}

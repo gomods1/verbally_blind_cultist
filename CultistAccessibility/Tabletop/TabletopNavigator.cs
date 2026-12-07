@@ -182,7 +182,7 @@ namespace CultistAccessibility.Tabletop
                 if (cards.Count == 0) continue;
                 string text = TextCleaner.CleanMultiline(portal.Payload.Description);
                 if (!string.IsNullOrEmpty(text)) BufferManager.AddStory(TextCleaner.Clean(portal.Payload.Label) + ": " + text);
-                string names = string.Join(", ", cards.Select(Describer.CardSummary).ToArray());
+                string names = string.Join(", ", cards.Select(c => Describer.CardSummary(c)).ToArray());
                 Speech.SayEvent(TextCleaner.Sentences(new[] { text, Strings.PortalWaiting(names) }));
                 _group = GroupVerbs;
                 _groupFocus[GroupVerbs] = portal;
@@ -1011,16 +1011,17 @@ namespace CultistAccessibility.Tabletop
                     break;
                 case StateEnum.Ongoing:
                 case StateEnum.Starting:
-                    foreach (var card in GameAccess.SphereCards(GameAccess.DominionSpheres(s, SituationDominionEnum.Storage))
-                        .Where(t => !Describer.IsObstacle(t)))
+                    // The window's contents row: every card face up (expedition obstacles included), as a click
+                    // on its picture shows it.
+                    foreach (var card in Describer.StoredCards(s))
                     {
                         var c = card;
                         list.Add(new NavEntry
                         {
                             Key = c,
-                            Summary = () => Strings.StoredHeading + ": " + Describer.CardSummary(c),
-                            Details = () => Describer.CardDetails(c),
-                            Activate = () => Inspect(new NavEntry { Summary = () => Describer.CardSummary(c), Details = () => Describer.CardDetails(c) })
+                            Summary = () => Strings.StoredHeading + ": " + Describer.CardSummary(c, faceUp: true),
+                            Details = () => Describer.CardDetails(c, faceUp: true),
+                            Activate = () => Inspect(new NavEntry { Summary = () => Describer.CardSummary(c, faceUp: true), Details = () => Describer.CardDetails(c, faceUp: true) })
                         });
                     }
                     string deck = Describer.DeckEffects(s);
@@ -1032,19 +1033,6 @@ namespace CultistAccessibility.Tabletop
                             Summary = () => Describer.DeckEffects(s),
                             Details = () => Describer.DeckDetails(s),
                             Activate = () => Speech.Say(Describer.DeckEffects(s))
-                        });
-                    }
-                    // Expedition obstacles still ahead, in the order they come, with what overcomes them (just above
-                    // the aspects); the one being faced is the window's page.
-                    foreach (var card in Describer.UpcomingObstacles(s))
-                    {
-                        var c = card;
-                        list.Add(new NavEntry
-                        {
-                            Key = c,
-                            Summary = () => Describer.ObstacleSummary(c),
-                            Details = () => Describer.CardDetails(c),
-                            Activate = () => Speech.Say(Describer.ObstacleSummary(c))
                         });
                     }
                     break;

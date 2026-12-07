@@ -157,7 +157,6 @@ StartUnavailable = 開始、利用不可: これらのカードでは開始で�
 CollectAll = すべて集める
 OutputHeading = 結果
 StoredHeading = 中身
-Obstacle = 障害: {0}
 PageOf = {1} ページ中 {0} ページ目
 NoMorePages = ほかのページはありません。
 VerbStarted = {0} 開始: {1}

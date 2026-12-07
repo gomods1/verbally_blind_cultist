@@ -179,7 +179,6 @@ StartUnavailable = Вперёд, недоступно: из этих карт н
 CollectAll = Забрать всё
 OutputHeading = Результаты
 StoredHeading = Внутри
-Obstacle = Препятствие: {0}
 PageOf = Страница {0} из {1}
 NoMorePages = Других страниц нет.
 VerbStarted = {0}, начало: {1}

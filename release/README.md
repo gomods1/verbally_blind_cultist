@@ -96,11 +96,10 @@ In a verb window:
 | Page Up / Page Down | Turn the pages of a long story (also Left / Right on the story line) |
 | Escape | Close the window |
 
-During an expedition, the Explore window lists the obstacles still ahead, in the order the expedition will face
-them, just above the aspects: one line each, "Obstacle:" with the game's own text for it, which names the aspects
-that overcome it (for example Treacherous Ground: we need Lantern to show us a way, or Forge to make one). The
-obstacle being faced now is not in the list: the window's story page tells it, with your odds. After a failure it
-comes back, since the expedition tries it again. I on the Explore verb lists them as well.
+The cards a running verb holds are read as "Inside:", as the window shows them. During an expedition this includes
+its obstacles, by name, once the expedition has begun (the game creates them when "Beginning an Expedition" ends).
+Enter on one reads the card, like clicking its picture: its description says what overcomes it (for example
+Treacherous Ground: Forge, or Lantern).
 
 In the Mansus: Up / Down move between the places. Enter on a face-up card takes it; Enter on a face-down card turns it over, Enter again takes it back.
 Each place is named, with its position, as on the map: the middle place shares the name of the Way and its card is

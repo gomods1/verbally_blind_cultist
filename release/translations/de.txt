@@ -164,7 +164,6 @@ StartUnavailable = Start, nicht verfügbar: Diese Karten ergeben kein Rezept, da
 CollectAll = Alles sammeln
 OutputHeading = Ergebnisse
 StoredHeading = Darin
-Obstacle = Hindernis: {0}
 PageOf = Seite {0} von {1}
 NoMorePages = Keine weiteren Seiten.
 VerbStarted = {0} beginnt: {1}

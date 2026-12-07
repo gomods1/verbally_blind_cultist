@@ -131,11 +131,12 @@ SpeechHost/                  x64 Prism host process
   (`Describer.RecipeLabel(s, latest: true)`); the window reads the page on screen.
 - Greedy slots grab their card (`GreedyAngel.GrabStack`) as the recipe starts, before the 4 Hz poll sees it: the
   patch queues the line (`TabletopEvents.QueueGrab`) and the poll speaks it after "continues" and "wants a card".
-- Expedition obstacles are cards in the Explore verb's Storage. Each one has an "encounter" recipe: the only recipe
-  that requires its element and has alternatives (`explorevault<kind>_<name>_encounter`, linked from
-  `explorevaulttick` in facing order). The encounter's StartLabel/StartDescription names the aspects that overcome
-  the obstacle; `Describer.UpcomingObstacles` lists the obstacles in the tick's link order, leaving out the one
-  whose encounter, attempts or outcomes are running now.
+- A verb's Storage (the window's contents row) shows every card face up: cards a recipe creates there are
+  shrouded (`SituationStorageSphere.IncreaseElement`), but `StoredManifestation.Shroud` does nothing and a click
+  opens the normal card details. So `Describer.StoredCards` / `CardSummary(faceUp: true)` name them; hidden elements
+  are invisible in the row and left out. Expedition obstacles are such cards, created when the setup recipe ends.
+  Read them exactly as shown (name, description): 1.6.0 added encounter texts and a facing order, which sighted
+  players do not get, and hid the cards anyway (it skipped shrouded ones) - never verified in a real expedition.
 - The Story buffer is filled only on completion (`TabletopEvents.AnnounceCompletion`, all note pages in order via
   `Describer.StoryPages`), plus the Mansus dream and the ending: opening, hovering, starting or predicting adds
   nothing (tester request).

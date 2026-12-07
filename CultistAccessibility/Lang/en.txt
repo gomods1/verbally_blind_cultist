@@ -171,7 +171,6 @@ StartUnavailable = Start, unavailable: these cards do not make a recipe that can
 CollectAll = Collect all
 OutputHeading = Results
 StoredHeading = Inside
-Obstacle = Obstacle: {0}
 PageOf = Page {0} of {1}
 NoMorePages = No other pages.
 # {0} verb, {1} recipe
