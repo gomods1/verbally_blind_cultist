@@ -34,7 +34,7 @@ kbpedestalup/down), Escape close window / open options (kbabort). Mouse wheel zo
 
 ### Mod keys
 Arrows, Enter, Home/End, Page Up/Down, Delete/Backspace (navigation, owned by the mod); F1 help; F2 verbosity;
-R repeat; I inspect; A read screen/group; H status; T timers; G next completed verb; 0-9 on a table card: the
+R repeat; I inspect; A read screen/group; H status; T timers; G next completed verb; 0-9 on a table card or in a slot's card list (`SectionKeys`): the
 player's card sections (Ctrl held + up to two digits, used on Ctrl release: sections up to 99) (saved in CultistAccessibility_sections.txt next to the dll); Ctrl+arrows review buffers;
 Ctrl+Shift+D debug dump (DebugLogging). Developer test keys (config DeveloperTestKeys, default false):
 Ctrl+Shift+F5 Contentment card, F6 Despair countdown, F7 save now, F9 Mansus portal, F10 basic cards, F11 ending
@@ -65,6 +65,8 @@ Navigation/                  generic uGUI navigator (menus, overlays, options, l
   UiReader                   labels/roles/states, game-specific readers (settings, legacy entries, mods, tabs)
   UiActions                  hover / click emulation, uGUI selection kept empty
   ScreenHints                per-screen default focus (Continue / Begin Game); screens whose message is read whole
+  TextEditing                the name field: echoes typed/deleted characters, Enter/Escape end it (the ending frame is
+                             kept from the navigators, or the same Enter reopened the field)
   MenuMessages               speaks the menu's save / safe-mode messages (HintsHolder) when they appear
 Tabletop/
   TabletopNavigator          Board (Verbs / Cards / Controls), verb Window, Mansus, modal Pickers

@@ -1,6 +1,6 @@
 # Cultist Simulator Accessibility - Deutsch. Schlüssel und Format sind in en.txt erklärt.
 
-ModLoaded = Cultist Simulator Barrierefreiheit geladen. Drücke jederzeit F1 für Hilfe.
+ModLoaded = Cultist Simulator Barrierefreiheit {0} geladen. Drücke jederzeit F1 für Hilfe.
 
 # Lists and navigation
 StartOfList = Anfang.
@@ -16,6 +16,11 @@ Maximum = Maximum.
 Minimum = Minimum.
 PercentValue = {0} Prozent
 EditingField = Bearbeiten. Tippe und drücke dann Eingabe.
+EditCurrent = Aktueller Text: {0}.
+EditBlank = leer
+EditSpace = Leerzeichen
+EditConfirmed = Bestätigt: {0}.
+EditCancelled = Bearbeitung abgebrochen: {0}.
 SliderHint = Ändere den Wert mit den Pfeiltasten links und rechts.
 PressNewKey = Drücke die neue Taste für diese Aktion.
 NoKeyBound = keine Taste
@@ -328,6 +333,8 @@ Help.Window.5 = Eingabe auf Start oder die Spieltaste S beginnt das Rezept. Eing
 Help.Window.6 = Eingabe auf dem Text der Geschichte liest ihn vollständig. Bild auf und Bild ab, oder links und rechts auf dem Text der Geschichte, blättern durch eine lange Geschichte.
 Help.Window.7 = Escape schließt das Fenster; Karten, die in den Slots eines nicht gestarteten Verbs liegen, kehren auf den Tisch zurück.
 Help.Window.8 = Ein kurzer Piepton auf einem Slot bedeutet, dass eine Karte vom Tisch hineinpasst oder dass er eine Karte enthält, die du herausnehmen kannst; auf Start, dass das Rezept starten wird.
+Help.Window.9 = Während einer Expedition listet ihr Fenster die Hindernisse auf, die sie erwarten. Eingabe auf einem Hindernis liest seine Details.
+Help.Window.10 = In der Kartenliste eines Slots sortieren die Zifferntasten Karten wie in der Gruppe Karten: 1 bis 9 legen die gewählte Karte und alle Karten mit demselben Namen in einen eigenen Abschnitt, 0 gibt sie ihrem automatischen Abschnitt zurück, und für die Abschnitte 10 bis 99 halte Strg gedrückt, tippe die Nummer und lass Strg los.
 
 Help.Mansus.Title = Der Mansus
 Help.Mansus.1 = Du träumst im Mansus. Karten, die meisten verdeckt, warten an den Orten, die du erreichen kannst.
@@ -339,6 +346,7 @@ Help.Picker.Title = Aus einer Liste wählen
 Help.Picker.1 = Pfeil auf und ab bewegen durch die Auswahl, Eingabe wählt, Escape bricht ab.
 Help.Picker.2 = {2} liest alles über die fokussierte Auswahl.
 Help.Picker.3 = Die Karten, die in einen Slot passen, stehen in denselben Abschnitten und derselben Reihenfolge wie in der Gruppe Karten: Bild ab und Bild auf springen zwischen den Abschnitten, {0} liest die ganze Liste.
+Help.Picker.4 = In der Kartenliste eines Slots sortieren die Zifferntasten Karten wie in der Gruppe Karten: 1 bis 9 legen die gewählte Karte und alle Karten mit demselben Namen in einen eigenen Abschnitt, 0 gibt sie ihrem automatischen Abschnitt zurück, und für die Abschnitte 10 bis 99 halte Strg gedrückt, tippe die Nummer und lass Strg los.
 
 Help.Global.1 = Tasten, die überall funktionieren:
 Help.Global.2 = {8} öffnet diese Hilfe. {7} ändert, wie viel gesagt wird.

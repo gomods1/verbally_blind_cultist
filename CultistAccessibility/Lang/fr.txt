@@ -1,6 +1,6 @@
 # Cultist Simulator Accessibility - Français. Les clés et le format sont expliqués dans en.txt.
 
-ModLoaded = Accessibilité de Cultist Simulator chargée. Appuyez sur F1 à tout moment pour obtenir de l'aide.
+ModLoaded = Accessibilité de Cultist Simulator {0} chargée. Appuyez sur F1 à tout moment pour obtenir de l'aide.
 
 # Lists and navigation
 StartOfList = Début.
@@ -16,6 +16,11 @@ Maximum = Maximum.
 Minimum = Minimum.
 PercentValue = {0} pour cent
 EditingField = Édition. Tapez, puis appuyez sur Entrée.
+EditCurrent = Texte actuel : {0}.
+EditBlank = vide
+EditSpace = espace
+EditConfirmed = Validé : {0}.
+EditCancelled = Édition annulée : {0}.
 SliderHint = Utilisez les flèches gauche et droite pour changer la valeur.
 PressNewKey = Appuyez sur la nouvelle touche pour cette action.
 NoKeyBound = aucune touche
@@ -328,6 +333,8 @@ Help.Window.5 = Entrée sur Commencer, ou la touche du jeu S, lance la recette. 
 Help.Window.6 = Entrée sur le texte de l'histoire le lit en entier. Page précédente et page suivante, ou gauche et droite sur le texte de l'histoire, tournent les pages d'une longue histoire.
 Help.Window.7 = Échap ferme la fenêtre ; les cartes laissées dans les emplacements d'un verbe non commencé reviennent sur la table.
 Help.Window.8 = Un bip court sur un emplacement signifie qu'une carte de la table lui convient, ou qu'il contient une carte que vous pouvez retirer ; sur Commencer, que la recette démarrera.
+Help.Window.9 = Pendant une expédition, sa fenêtre liste les obstacles qui l'attendent. Entrée sur un obstacle lit ses détails.
+Help.Window.10 = Dans la liste des cartes d'un emplacement, les touches numériques trient les cartes comme dans le groupe Cartes : 1 à 9 placent la carte sélectionnée, et toutes les cartes du même nom, dans une section à vous, 0 la rend à sa section automatique, et pour les sections 10 à 99, maintenez Ctrl, tapez le numéro, puis relâchez Ctrl.
 
 Help.Mansus.Title = La Manse
 Help.Mansus.1 = Vous rêvez dans la Manse. Des cartes, face cachée pour la plupart, attendent aux endroits que vous pouvez atteindre.
@@ -339,6 +346,7 @@ Help.Picker.Title = Choix dans une liste
 Help.Picker.1 = Les flèches haut et bas parcourent les choix, Entrée en choisit un, Échap annule.
 Help.Picker.2 = {2} lit tout sur le choix sélectionné.
 Help.Picker.3 = Les cartes qui conviennent à un emplacement sont listées dans les mêmes sections et le même ordre que le groupe Cartes : Page suivante et Page précédente passent d'une section à l'autre, {0} lit toute la liste.
+Help.Picker.4 = Dans la liste des cartes d'un emplacement, les touches numériques trient les cartes comme dans le groupe Cartes : 1 à 9 placent la carte sélectionnée, et toutes les cartes du même nom, dans une section à vous, 0 la rend à sa section automatique, et pour les sections 10 à 99, maintenez Ctrl, tapez le numéro, puis relâchez Ctrl.
 
 Help.Global.1 = Touches qui fonctionnent partout :
 Help.Global.2 = {8} ouvre cette aide. {7} change la quantité d'informations annoncées.

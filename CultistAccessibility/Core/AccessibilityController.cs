@@ -98,7 +98,8 @@ namespace CultistAccessibility.Core
 
             if (DeveloperTools.HandleGlobalInput(screen)) return;
 
-            bool typing = KeyInput.TextFieldFocused || InputGate.PassThrough;
+            bool editing = Navigation.TextEditing.Update();
+            bool typing = editing || KeyInput.TextFieldFocused || InputGate.PassThrough;
             bool consumed = false;
             if (!typing)
             {

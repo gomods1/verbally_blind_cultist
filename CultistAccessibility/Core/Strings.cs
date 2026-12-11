@@ -13,7 +13,7 @@ namespace CultistAccessibility.Core
         private static string T([CallerMemberName] string key = null) => Loc.Get(key);
         private static string F(string key, params object[] args) => Loc.Format(key, args);
 
-        public static string ModLoaded => T();
+        public static string ModLoaded(string version) => F(nameof(ModLoaded), version);
 
         // Lists and navigation
         public static string StartOfList => T();
@@ -29,6 +29,11 @@ namespace CultistAccessibility.Core
         public static string Minimum => T();
         public static string PercentValue(int percent) => F(nameof(PercentValue), percent);
         public static string EditingField => T();
+        public static string EditCurrent(string text) => F(nameof(EditCurrent), text);
+        public static string EditBlank => T();
+        public static string EditSpace => T();
+        public static string EditConfirmed(string text) => F(nameof(EditConfirmed), text);
+        public static string EditCancelled(string text) => F(nameof(EditCancelled), text);
         public static string SliderHint => T();
         public static string PressNewKey => T();
         public static string NoKeyBound => T();

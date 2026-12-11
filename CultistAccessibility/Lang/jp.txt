@@ -1,6 +1,6 @@
 # Cultist Simulator Accessibility - 日本語 (the game's culture id is "jp"). Keys and format are explained in en.txt.
 
-ModLoaded = Cultist Simulator アクセシビリティを読み込みました。F1 キーでいつでもヘルプを開けます。
+ModLoaded = Cultist Simulator アクセシビリティ {0} を読み込みました。F1 キーでいつでもヘルプを開けます。
 
 # Lists and navigation
 StartOfList = 先頭。
@@ -16,6 +16,11 @@ Maximum = 最大。
 Minimum = 最小。
 PercentValue = {0} パーセント
 EditingField = 編集中。入力してから Enter を押してください。
+EditCurrent = 現在のテキスト: {0}。
+EditBlank = 空白
+EditSpace = スペース
+EditConfirmed = 確定しました: {0}。
+EditCancelled = 編集を取り消しました: {0}。
 SliderHint = 左右の矢印キーで値を変更します。
 PressNewKey = この操作に割り当てる新しいキーを押してください。
 NoKeyBound = キーなし
@@ -317,6 +322,8 @@ Help.Window.5 = 開始で Enter、またはゲームのキー S でレシピを�
 Help.Window.6 = ストーリーの文章で Enter を押すと全文を読みます。Page Up と Page Down、またはストーリーの文章上で左右を押すと、長いストーリーのページをめくります。
 Help.Window.7 = Escape でウィンドウを閉じます。開始していない動詞のスロットに残したカードはテーブルに戻ります。
 Help.Window.8 = スロットでの短いビープ音は、テーブルのカードがそこに合う、または取り出せるカードが入っていることを示します。開始では、レシピを開始できることを示します。
+Help.Window.9 = 探索の進行中は、そのウィンドウに待ち受ける障害が一覧表示されます。障害の上で Enter を押すと詳細を読みます。
+Help.Window.10 = スロットのカード一覧でも、カードグループと同じく数字キーでカードを分類できます。1 から 9 でフォーカスしたカードと同じ名前のすべてのカードを自分のセクションに入れ、0 で自動のセクションに戻します。10 から 99 のセクションには、Ctrl を押したまま番号を入力し、Ctrl を離します。
 
 Help.Mansus.Title = マンサス
 Help.Mansus.1 = あなたはマンサスで夢を見ています。行ける場所にカードが待っています。ほとんどは裏向きです。
@@ -328,6 +335,7 @@ Help.Picker.Title = 一覧から選ぶ
 Help.Picker.1 = 上下の矢印キーで選択肢を移動、Enter で決定、Escape でキャンセルします。
 Help.Picker.2 = {2} でフォーカス中の選択肢のすべてを読みます。
 Help.Picker.3 = スロットに合うカードは、カードグループと同じセクションと順番で並びます。Page Down と Page Up でセクション間を移動し、{0} で一覧全体を読みます。
+Help.Picker.4 = スロットのカード一覧でも、カードグループと同じく数字キーでカードを分類できます。1 から 9 でフォーカスしたカードと同じ名前のすべてのカードを自分のセクションに入れ、0 で自動のセクションに戻します。10 から 99 のセクションには、Ctrl を押したまま番号を入力し、Ctrl を離します。
 
 Help.Global.1 = どこでも使えるキー:
 Help.Global.2 = {8} でこのヘルプを開きます。{7} で読み上げの詳しさを変えます。

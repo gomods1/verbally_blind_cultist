@@ -4,7 +4,7 @@
 # Help lines: {0} read screen key, {1} repeat, {2} inspect, {3} status, {4} timers, {5} next completed verb,
 # {6} empty slot, {7} verbosity, {8} help. [[UI_CONTINUE]] is replaced by the game's own label for that key.
 
-ModLoaded = Cultist Simulator accessibility loaded. Press F1 for help at any time.
+ModLoaded = Cultist Simulator accessibility {0} loaded. Press F1 for help at any time.
 
 # Lists and navigation
 StartOfList = Top.
@@ -20,6 +20,11 @@ Maximum = Maximum.
 Minimum = Minimum.
 PercentValue = {0} percent
 EditingField = Editing. Type, then press Enter.
+EditCurrent = Current text: {0}.
+EditBlank = blank
+EditSpace = space
+EditConfirmed = Confirmed: {0}.
+EditCancelled = Editing cancelled: {0}.
 SliderHint = Use left and right arrows to change the value.
 PressNewKey = Press the new key for this action.
 NoKeyBound = no key
@@ -347,6 +352,8 @@ Help.Window.5 = Enter on Start, or the game key S, begins the recipe. Enter on a
 Help.Window.6 = Enter on the story text reads it in full. Page up and page down, or left and right on the story text, turn the pages of a long story.
 Help.Window.7 = Escape closes the window; cards left in slots of an unstarted verb return to the table.
 Help.Window.8 = A short beep on a slot means a card on the table fits it, or it holds a card you can take out; on Start, that the recipe will start.
+Help.Window.9 = While an expedition is under way, its window lists the obstacles that await it. Enter on an obstacle reads its details.
+Help.Window.10 = In the list of cards for a slot, number keys sort cards as in the Cards group: 1 to 9 put the focused card, and every card with the same name, in a section of your own, 0 gives it back to its automatic section, and for sections 10 to 99 hold Ctrl, type the number, then release Ctrl.
 
 Help.Mansus.Title = The Mansus
 Help.Mansus.1 = You are dreaming in the Mansus. Cards, most of them face down, wait at the places you can reach.
@@ -358,6 +365,7 @@ Help.Picker.Title = Choosing from a list
 Help.Picker.1 = Up and down arrows move through the choices, Enter picks one, Escape cancels.
 Help.Picker.2 = {2} reads everything about the focused choice.
 Help.Picker.3 = The cards that fit a slot are listed in the same sections and order as the Cards group: Page Up and Page Down jump between sections, {0} reads the whole list.
+Help.Picker.4 = In the list of cards for a slot, number keys sort cards as in the Cards group: 1 to 9 put the focused card, and every card with the same name, in a section of your own, 0 gives it back to its automatic section, and for sections 10 to 99 hold Ctrl, type the number, then release Ctrl.
 
 Help.Global.1 = Keys that work everywhere:
 Help.Global.2 = {8} opens this help. {7} changes how much is said.

@@ -50,6 +50,10 @@ Everywhere:
 Every time focus moves, the Details buffer becomes the current one, holding everything about the focused item:
 Control + Up then reads it line by line, from the top.
 
+Your character's name is in the Controls group on the table. Enter on it starts editing: each character you type
+or delete is read, Left / Right read the character at the cursor, Up / Down read the whole name. Enter confirms the
+name, Escape cancels.
+
 On the table:
 
 | Key | Action |
@@ -77,7 +81,7 @@ For more than nine sections, hold Ctrl, type the
 number (one or two digits, so up to 99; each digit is read as you type) and release Ctrl. Cards of that name that arrive later join the same section. 0 gives the card back to its automatic section. Your
 choices are kept in `CultistAccessibility_sections.txt` next to the mod and apply to every game. A face-down card
 has to be turned over first. The number keys replace the game's 1, 2 and 3 zoom levels, which change nothing you can
-hear.
+hear. They work the same way in the list of cards for a slot.
 
 A short beep when focus lands on a card means Enter can use it: a verb would take it now, or it is face down and
 turns over. In a verb window the beep marks a slot that a card on the table fits (or that holds a card you can take
@@ -88,7 +92,7 @@ In a verb window:
 | Key | Action |
 |---|---|
 | Up / Down | Story text, slots, Start, cards inside, results, Collect all, aspect totals |
-| Enter on a slot | List the cards on the table that fit it, in the same sections as the Cards group: Page Up / Down jump between sections, A reads the list (the first choice empties a full slot) |
+| Enter on a slot | List the cards on the table that fit it, in the same sections as the Cards group: Page Up / Down jump between sections, A reads the list (the first choice empties a full slot). Number keys and Ctrl + number sort the focused card into your sections, as in the Cards group |
 | Delete or Backspace | Take the card out of the focused slot |
 | Enter on Start (or the game's S key) | Begin the recipe |
 | Enter on a face-down result | Turn it over; Enter again takes it to the table |

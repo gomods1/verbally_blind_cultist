@@ -1,6 +1,6 @@
 # Cultist Simulator Accessibility - Español. Las claves y el formato se explican en en.txt.
 
-ModLoaded = Accesibilidad de Cultist Simulator cargada. Pulsa F1 para obtener ayuda en cualquier momento.
+ModLoaded = Accesibilidad de Cultist Simulator {0} cargada. Pulsa F1 para obtener ayuda en cualquier momento.
 
 # Lists and navigation
 StartOfList = Principio.
@@ -16,6 +16,11 @@ Maximum = Máximo.
 Minimum = Mínimo.
 PercentValue = {0} por ciento
 EditingField = Editando. Escribe y pulsa Intro.
+EditCurrent = Texto actual: {0}.
+EditBlank = en blanco
+EditSpace = espacio
+EditConfirmed = Confirmado: {0}.
+EditCancelled = Edición cancelada: {0}.
 SliderHint = Usa las flechas izquierda y derecha para cambiar el valor.
 PressNewKey = Pulsa la nueva tecla para esta acción.
 NoKeyBound = sin tecla
@@ -328,6 +333,8 @@ Help.Window.5 = Intro sobre Iniciar, o la tecla del juego S, empieza la receta. 
 Help.Window.6 = Intro sobre el texto de la historia lo lee completo. Retroceder página y avanzar página, o izquierda y derecha sobre el texto de la historia, pasan las páginas de una historia larga.
 Help.Window.7 = Escape cierra la ventana; las cartas que queden en los espacios de un verbo sin iniciar vuelven a la mesa.
 Help.Window.8 = Un pitido corto en un espacio significa que una carta de la mesa encaja en él, o que tiene una carta que puedes sacar; en Iniciar, que la receta empezará.
+Help.Window.9 = Durante una expedición, su ventana lista los obstáculos que la esperan. Intro sobre un obstáculo lee sus detalles.
+Help.Window.10 = En la lista de cartas de un espacio, las teclas numéricas ordenan las cartas como en el grupo Cartas: 1 a 9 ponen la carta enfocada, y todas las cartas con el mismo nombre, en una sección tuya, 0 la devuelve a su sección automática, y para las secciones 10 a 99 mantén Ctrl, escribe el número y suelta Ctrl.
 
 Help.Mansus.Title = El Dominio
 Help.Mansus.1 = Estás soñando en el Dominio. Hay cartas, casi todas boca abajo, esperando en los lugares a los que puedes llegar.
@@ -339,6 +346,7 @@ Help.Picker.Title = Elegir de una lista
 Help.Picker.1 = Las flechas arriba y abajo recorren las opciones, Intro elige una, Escape cancela.
 Help.Picker.2 = {2} lee todo sobre la opción enfocada.
 Help.Picker.3 = Las cartas que encajan en un espacio se listan en las mismas secciones y el mismo orden que el grupo Cartas: Avanzar página y Retroceder página saltan entre secciones, {0} lee toda la lista.
+Help.Picker.4 = En la lista de cartas de un espacio, las teclas numéricas ordenan las cartas como en el grupo Cartas: 1 a 9 ponen la carta enfocada, y todas las cartas con el mismo nombre, en una sección tuya, 0 la devuelve a su sección automática, y para las secciones 10 a 99 mantén Ctrl, escribe el número y suelta Ctrl.
 
 Help.Global.1 = Teclas que funcionan en todas partes:
 Help.Global.2 = {8} abre esta ayuda. {7} cambia cuánto se dice.

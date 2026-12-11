@@ -14,6 +14,8 @@ namespace CultistAccessibility.Tabletop
         public string Section;
         public Func<List<string>> Details;
         public Action OnChoose;
+        /// <summary>The table card this option stands for: number keys put its kind in a section (null: not a card).</summary>
+        public SecretHistories.UI.Token Card;
     }
 
     /// <summary>
@@ -24,12 +26,15 @@ namespace CultistAccessibility.Tabletop
     /// </summary>
     internal sealed class Picker
     {
-        private readonly List<PickerOption> _options;
+        private List<PickerOption> _options;
         private readonly Action _onCancel;
         private int _index;
 
         public string Title { get; }
         public bool IsOpen { get; private set; }
+
+        /// <summary>Builds the options again after the player changed a card's section (sections and order change).</summary>
+        public Func<List<PickerOption>> Rebuild;
 
         public Picker(string title, List<PickerOption> options, Action onCancel = null)
         {
@@ -89,6 +94,7 @@ namespace CultistAccessibility.Tabletop
                 if (d != null && d.Count > 0) Speech.Say(TextCleaner.Sentences(d));
                 else Speech.Say(_options[_index].Label);
             }
+            else if (SectionKeys.Read() is int number) AssignSection(number);
             else if (KeyInput.Hotkey(ModConfig.KeyReadScreen.Value))
             {
                 Speech.Say(Title + " " + TextCleaner.Sentences(_options
@@ -115,6 +121,27 @@ namespace CultistAccessibility.Tabletop
             if (ModConfig.Level == Verbosity.Verbose) label += ", " + Strings.PositionOf(i + 1, _options.Count);
             if (newSection) label = SectionHeading(section) + ". " + label;
             Speech.SayFocus(label);
+            UpdateDetails();
+        }
+
+        /// <summary>
+        /// Number keys on a card option: the same player sections as in the Cards group. The list is rebuilt in its
+        /// new order and focus stays on the card.
+        /// </summary>
+        private void AssignSection(int number)
+        {
+            var card = _options[_index].Card;
+            if (card == null || Rebuild == null)
+            {
+                Speech.Say(Strings.SectionNeedsCard);
+                return;
+            }
+            if (!SectionKeys.Assign(card, number)) return;
+            var rebuilt = Rebuild();
+            if (rebuilt == null || rebuilt.Count == 0) return;
+            _options = rebuilt;
+            int i = _options.FindIndex(o => o.Card == card);
+            _index = i >= 0 ? i : Math.Min(_index, _options.Count - 1);
             UpdateDetails();
         }
 

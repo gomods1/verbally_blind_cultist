@@ -17,7 +17,7 @@ namespace CultistAccessibility
     {
         public const string Guid = "accessibility.cultistsimulator.screenreader";
         public const string ModName = "Cultist Simulator Accessibility";
-        public const string ModVersion = "1.6.1";
+        public const string ModVersion = "1.7.0";
 
         internal static Plugin Instance { get; private set; }
         internal static ManualLogSource Log { get; private set; }
@@ -43,7 +43,7 @@ namespace CultistAccessibility
                 ApplyPatches();
                 CreateHandlers();
                 HelpSystem.RegisterDefaultContexts();
-                Speech.Say(Strings.ModLoaded);
+                Speech.Say(Strings.ModLoaded(ModVersion));
                 LogInfo(ModName + " " + ModVersion + " loaded");
             }
             catch (Exception ex)

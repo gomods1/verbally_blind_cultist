@@ -1,6 +1,6 @@
 # Cultist Simulator Accessibility - 简体中文 (the game's culture id is "zh-hans"). Keys and format are explained in en.txt.
 
-ModLoaded = Cultist Simulator 无障碍模组已加载。随时按 F1 获取帮助。
+ModLoaded = Cultist Simulator 无障碍模组 {0} 已加载。随时按 F1 获取帮助。
 
 # Lists and navigation
 StartOfList = 顶部。
@@ -16,6 +16,11 @@ Maximum = 最大值。
 Minimum = 最小值。
 PercentValue = 百分之 {0}
 EditingField = 正在编辑。输入后按回车键。
+EditCurrent = 当前文本：{0}。
+EditBlank = 空白
+EditSpace = 空格
+EditConfirmed = 已确认：{0}。
+EditCancelled = 已取消编辑：{0}。
 SliderHint = 用左右方向键更改数值。
 PressNewKey = 请按下此操作的新按键。
 NoKeyBound = 无按键
@@ -317,6 +322,8 @@ Help.Window.5 = 在开始上按回车键，或按游戏按键 S，开始配方�
 Help.Window.6 = 在故事文本上按回车键朗读全文。Page Up 和 Page Down，或在故事文本上按左右键，可以翻动长故事的页面。
 Help.Window.7 = Escape 键关闭窗口；留在未开始行动的卡槽中的卡牌会回到桌面。
 Help.Window.8 = 卡槽上的短促提示音表示桌面上有适合它的卡牌，或者其中有可以取出的卡牌；在“开始”上表示配方可以开始。
+Help.Window.9 = 远征进行期间，其窗口会列出等待它的障碍。在障碍上按回车键朗读其详细信息。
+Help.Window.10 = 在卡槽的卡牌列表中，数字键与卡牌分组中一样整理卡牌：1 到 9 把聚焦的卡牌以及所有同名卡牌放进你自己的部分，0 把它放回自动部分；部分 10 到 99：按住 Ctrl，输入编号，然后松开 Ctrl。
 
 Help.Mansus.Title = 漫宿
 Help.Mansus.1 = 你正在漫宿中做梦。卡牌在你能到达的地方等待，大多背面朝上。
@@ -328,6 +335,7 @@ Help.Picker.Title = 从列表中选择
 Help.Picker.1 = 上下方向键在选项之间移动，回车键选择，Escape 键取消。
 Help.Picker.2 = {2} 朗读聚焦选项的全部信息。
 Help.Picker.3 = 适合某个卡槽的卡牌按与卡牌分组相同的部分和顺序列出：Page Down 和 Page Up 在各部分之间跳转，{0} 朗读整个列表。
+Help.Picker.4 = 在卡槽的卡牌列表中，数字键与卡牌分组中一样整理卡牌：1 到 9 把聚焦的卡牌以及所有同名卡牌放进你自己的部分，0 把它放回自动部分；部分 10 到 99：按住 Ctrl，输入编号，然后松开 Ctrl。
 
 Help.Global.1 = 在任何地方都有效的按键：
 Help.Global.2 = {8} 打开此帮助。{7} 更改朗读的详细程度。

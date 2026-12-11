@@ -826,9 +826,7 @@ namespace CultistAccessibility.Navigation
                         BeginKeybindCapture(f);
                         return;
                     }
-                    UiActions.Select(f.gameObject);
-                    f.ActivateInputField();
-                    Speech.Say(Strings.EditingField);
+                    TextEditing.Begin(f);
                     return;
                 }
                 case UiItemKind.Slider:
